@@ -23,7 +23,7 @@ Android用デモアプリ(link_demo_app)の設定
 
 ## 〇IFTTT連携設定例
 
-Google spreadシートにセンサー値を記録する
+[[Google spreadシートにセンサー値を記録する|ex1-AddGoogleSpreadSheet]]
 
 
 ## 〇その他のリソース
